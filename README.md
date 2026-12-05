@@ -43,5 +43,5 @@ I enjoy approaching problems with curiosity and a structured mindset. My process
 ## Find me
 
 - [Portfolio site](https://knorthrup15.github.io)
-- [LinkedIn](https://www.linkedin.com/in/katie-northrup-153a5b292/)
+- [LinkedIn](https://www.linkedin.com/in/katie-northrup)
 - katie.northrup2005@yahoo.com
