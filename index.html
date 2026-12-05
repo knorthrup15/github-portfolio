@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katie Northrup | Data Scientist</title>
+<meta name="description" content="Katie Northrup is an aspiring data scientist and University of Arizona graduate working in Python, R, and SQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F2F5F7; --ink:#16212E; --muted:#51606F; --grid:#DCE4EA;
+  --accent:#0F7C8A; --accent-dark:#0A5560; --mark:#F2C94C;
+  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
+  --body:"Public Sans","Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink); font:400 1.0625rem/1.6 var(--body);
+  background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px;
+}
+a{color:var(--accent-dark)}
+a:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.5rem}
+nav{padding:1.25rem 0}
+nav .wrap{display:flex;gap:1.5rem;justify-content:flex-end;flex-wrap:wrap}
+nav a{font-weight:600;text-decoration:none;color:var(--ink)}
+nav a:hover{text-decoration:underline}
+
+.hero{padding:3rem 0 4rem}
+h1{font:800 clamp(3rem,8vw,5.5rem)/0.95 var(--head);margin:0 0 1.25rem;letter-spacing:-0.02em}
+.lede{max-width:34rem;font-size:1.2rem;color:var(--muted);margin:0 0 1.75rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--ink);border-radius:4px;font-weight:600;text-decoration:none;color:var(--ink);background:var(--paper)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn:hover{background:var(--mark);color:var(--ink);border-color:var(--ink)}
+
+section{padding:2.5rem 0}
+h2{font:800 2rem/1.1 var(--head);margin:0 0 1.5rem;display:inline-block;background:linear-gradient(transparent 62%,var(--mark) 62%)}
+.panel{background:var(--paper);border:2px solid var(--ink);padding:1.5rem 1.75rem;margin-bottom:1.5rem}
+.panel h3{font:600 1.4rem/1.2 var(--head);margin:0 0 .35rem}
+.meta{color:var(--muted);font-size:.95rem;margin:0 0 .9rem}
+.panel p.desc{max-width:44rem;margin:0 0 .9rem}
+.panel h4{font:600 1rem var(--head);margin:0 0 .4rem}
+.panel ul{margin:0 0 1rem;padding-left:1.2rem}
+.panel li{margin-bottom:.4rem;max-width:44rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1rem;padding:0;list-style:none}
+.tags li{margin:0;padding:.15rem .6rem;border:1.5px solid var(--accent-dark);border-radius:99px;font-size:.85rem;font-weight:500;color:var(--accent-dark)}
+.links a{font-weight:600;margin-right:1.25rem}
+
+.about-intro{max-width:44rem;font-size:1.15rem;margin:0 0 1.5rem}
+.about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:1.5rem;align-items:start}
+.about-grid .panel{margin-bottom:0}
+.about-grid .panel h3{font-size:1.2rem;margin-bottom:.75rem}
+.about-grid .panel p{margin:0}
+.about-grid .panel ul{margin:0}
+.skills-table{width:100%;border-collapse:collapse;font-size:.98rem}
+.skills-table th,.skills-table td{text-align:left;vertical-align:top;padding:.45rem 0;border-bottom:1.5px solid var(--grid)}
+.skills-table tr:last-child th,.skills-table tr:last-child td{border-bottom:0}
+.skills-table th{font-weight:600;padding-right:1rem;white-space:nowrap}
+
+.edu{max-width:44rem}
+footer{padding:3rem 0 4rem}
+footer p{margin:.25rem 0}
+
+@media (max-width:760px){.hero{padding-top:1.5rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main"><div class="wrap">
+  <a href="#about">About</a>
+  <a href="#projects">Projects</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+  <header class="hero">
+    <div>
+      <h1>Katie Northrup</h1>
+      <p class="lede">Data scientist and University of Arizona graduate. I build data pipelines, statistical models, and R tools that turn messy data into clear answers.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">See my projects</a>
+        <a class="btn" href="https://github.com/knorthrup15">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/k-north-153a5b292/">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="about-intro">I'm an aspiring data scientist with a strong interest in using data to uncover patterns, solve real-world problems, and support data-driven decision-making. I'm passionate about combining analytical thinking, programming, and statistical methods to turn complex datasets into meaningful insights.</p>
+
+    <div class="about-grid">
+      <div class="panel">
+        <h3>Technical skills</h3>
+        <table class="skills-table">
+          <tbody>
+            <tr><th scope="row">Programming</th><td>Python, R, SQL</td></tr>
+            <tr><th scope="row">Data analysis</th><td>pandas, NumPy, tidyverse, Excel</td></tr>
+            <tr><th scope="row">Visualization</th><td>Matplotlib, Seaborn</td></tr>
+            <tr><th scope="row">Databases</th><td>MySQL</td></tr>
+            <tr><th scope="row">Other</th><td>Git, GitHub, Jupyter Notebook, RStudio, LaTeX</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="panel">
+        <h3>Areas of interest</h3>
+        <ul>
+          <li>Predictive modeling</li>
+          <li>Data visualization and storytelling</li>
+          <li>Statistical analysis</li>
+          <li>Data-driven problem solving</li>
+        </ul>
+      </div>
+
+      <div class="panel">
+        <h3>My approach to problem-solving</h3>
+        <p>I enjoy approaching problems with curiosity and a structured mindset. My process typically involves exploring and cleaning data, identifying trends, testing hypotheses, and communicating findings through clear visualizations and actionable insights.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="panel">
+      <h3>NHANESanalyzer: An R Package for Health Survey Data</h3>
+      <p class="meta">Package developer, team of 3 · Jan – May 2026</p>
+      <p class="desc">Co-developed an R package that lets users with minimal coding experience quickly summarize and visualize NHANES health survey data.</p>
+      <h4>What I built</h4>
+      <ul>
+        <li>A suite of functions for numeric and categorical summaries, missing-data reports, group comparisons, and distribution plots.</li>
+        <li>A human-readable variable-naming layer, so users never need to touch raw NHANES column codes.</li>
+        <li>The function API, documentation, and a full package vignette, designed with a team of three.</li>
+      </ul>
+      <ul class="tags"><li>R</li><li>Package development</li><li>Documentation</li><li>Teamwork</li></ul>
+    </article>
+
+    <article class="panel">
+      <h3>Modeling Sleep Quality and Sleep Disorder Risk from Lifestyle Data</h3>
+      <p class="meta">Data scientist · Aug – Dec 2025</p>
+      <p class="desc">Used linear and logistic regression to find which lifestyle and demographic factors most strongly predict sleep quality and sleep disorder risk across 374 adults.</p>
+      <h4>What I found</h4>
+      <ul>
+        <li>Stress is the dominant driver of day-to-day sleep quality. Each unit increase costs about 0.5 points (p &lt; 0.001).</li>
+        <li>BMI category is the dominant driver of clinical sleep disorder risk, with 46x higher odds for overweight and obese individuals.</li>
+        <li>The linear model explained 94% of variance, and the logistic model reached 90.6% classification accuracy.</li>
+      </ul>
+      <h4>How I built it</h4>
+      <ul>
+        <li>Worked through a complete-separation issue in the logistic model by collapsing BMI categories.</li>
+        <li>Validated both models with full diagnostics: VIF, Shapiro-Wilk, and Hosmer-Lemeshow tests.</li>
+      </ul>
+      <ul class="tags"><li>R</li><li>Linear regression</li><li>Logistic regression</li><li>Model diagnostics</li></ul>
+    </article>
+
+    <article class="panel">
+      <h3>Do Critically Acclaimed Movies Actually Make Money?</h3>
+      <p class="meta">Data engineer / analyst · Jan – May 2025</p>
+      <p class="desc">Built an end-to-end pipeline combining MovieLens user ratings and tags with TMDb financial data (budget, revenue, production company) to explore whether audience sentiment predicts box office success.</p>
+      <h4>What I found</h4>
+      <ul>
+        <li>A clear "blockbuster effect" in profit concentration.</li>
+        <li>Only mixed alignment between user ratings and revenue. Financial success often diverges sharply from critical reception.</li>
+      </ul>
+      <h4>How I built it</h4>
+      <ul>
+        <li>Designed a normalized relational schema in MySQL.</li>
+        <li>Enriched the data through the TMDb API under real rate-limit constraints.</li>
+        <li>Ran SQL-driven analyses in Python with matplotlib.</li>
+      </ul>
+      <ul class="tags"><li>Python</li><li>MySQL</li><li>ETL</li><li>APIs</li><li>matplotlib</li></ul>
+    </article>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="edu">
+      <p><strong>The University of Arizona, College of Science</strong><br>
+      B.S. in Data Science, December 2026 · GPA 3.37</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p><a href="mailto:katie.northrup2005@yahoo.com">katie.northrup2005@yahoo.com</a></p>
+  <p><a href="https://www.linkedin.com/in/k-north-153a5b292/">LinkedIn</a> · <a href="https://github.com/knorthrup15">GitHub</a></p>
+</div></footer>
+
+</body>
+</html>
